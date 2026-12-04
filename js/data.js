@@ -166,9 +166,9 @@ KF.agentUrl = (agentId, sourceUrl) => {
   const enc = encodeURIComponent(L.url);
   if (agentId === "kakobuy") {
     if (L.channel === "weidian" && L.id) {
-      return `https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D${L.id}&affcode=${KF.invite.kakobuy}`;
+      return `https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D${L.id}&affcode=${KF.invite.kakobuy}`;
     }
-    return `https://www.kakobuy.com/item/details?url=${enc}&affcode=${KF.invite.kakobuy}`;
+    return `https://item2.kakobuy.com/item/details?url=${enc}&affcode=${KF.invite.kakobuy}`;
   }
   if (agentId === "oopbuy") {
     return `https://oopbuy.com/goods/details?channel=${L.channel}&id=${L.id}&inviteCode=${KF.invite.oopbuy}`;
